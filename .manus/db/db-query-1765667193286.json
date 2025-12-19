@@ -1,0 +1,28 @@
+{
+  "query": "SELECT id, userId, lrPrediction, createdAt FROM predictions ORDER BY id DESC LIMIT 3",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2x7FFSxpYUtTbzW.root --database 6Vxhdk7sPFLCxWzenPeQwU --execute SELECT id, userId, lrPrediction, createdAt FROM predictions ORDER BY id DESC LIMIT 3",
+  "rows": [
+    {
+      "id": "90007",
+      "userId": "2",
+      "lrPrediction": "Basic",
+      "createdAt": "2025-12-13 23:05:57"
+    },
+    {
+      "id": "90006",
+      "userId": "2",
+      "lrPrediction": "Basic",
+      "createdAt": "2025-12-13 23:05:15"
+    },
+    {
+      "id": "90005",
+      "userId": "2",
+      "lrPrediction": "Basic",
+      "createdAt": "2025-12-13 23:04:13"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tuserId\tlrPrediction\tcreatedAt\n90007\t2\tBasic\t2025-12-13 23:05:57\n90006\t2\tBasic\t2025-12-13 23:05:15\n90005\t2\tBasic\t2025-12-13 23:04:13\n",
+  "stderr": "",
+  "execution_time_ms": 48
+}

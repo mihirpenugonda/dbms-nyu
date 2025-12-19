@@ -1,0 +1,1 @@
+ALTER TABLE `planSelections` MODIFY COLUMN `userId` int;

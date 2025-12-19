@@ -1,0 +1,41 @@
+{
+  "feature_names": [
+    "HighBP",
+    "HighChol",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "insurance_tiers": {
+    "0": "Basic",
+    "1": "Standard",
+    "2": "Premium"
+  },
+  "model_info": {
+    "logistic_regression": {
+      "accuracy": 0.7940952173439373,
+      "model_type": "Linear Classification"
+    },
+    "random_forest": {
+      "accuracy": 0.8670443403420852,
+      "model_type": "Ensemble Learning"
+    },
+    "xgboost": {
+      "accuracy": 0.9355049569669899,
+      "model_type": "Gradient Boosting"
+    }
+  }
+}

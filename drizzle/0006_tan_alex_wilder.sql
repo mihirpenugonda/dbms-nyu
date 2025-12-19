@@ -1,0 +1,1 @@
+ALTER TABLE `predictions` MODIFY COLUMN `userId` int;

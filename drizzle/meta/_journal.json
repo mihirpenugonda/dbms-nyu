@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765655049803,
+      "tag": "0000_lonely_old_lace",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765655148856,
+      "tag": "0001_warm_sinister_six",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1765656748978,
+      "tag": "0002_omniscient_magik",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1765665429899,
+      "tag": "0003_tearful_lucky_pierre",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1765666146229,
+      "tag": "0004_dear_stardust",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1765666631703,
+      "tag": "0005_safe_the_twelve",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1765667023001,
+      "tag": "0006_tan_alex_wilder",
+      "breakpoints": true
+    }
+  ]
+}

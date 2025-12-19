@@ -1,0 +1,21 @@
+{
+  "query": "SELECT * FROM planSelections ORDER BY id DESC LIMIT 1",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2x7FFSxpYUtTbzW.root --database 6Vxhdk7sPFLCxWzenPeQwU --execute SELECT * FROM planSelections ORDER BY id DESC LIMIT 1",
+  "rows": [
+    {
+      "id": "1",
+      "userId": "2",
+      "predictionId": "90008",
+      "planId": "1",
+      "selectedPlan": "Basic",
+      "recommendedPlan": "Basic",
+      "monthlyPremium": "150",
+      "status": "active",
+      "createdAt": "2025-12-13 23:07:21"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tuserId\tpredictionId\tplanId\tselectedPlan\trecommendedPlan\tmonthlyPremium\tstatus\tcreatedAt\n1\t2\t90008\t1\tBasic\tBasic\t150\tactive\t2025-12-13 23:07:21\n",
+  "stderr": "",
+  "execution_time_ms": 51
+}
